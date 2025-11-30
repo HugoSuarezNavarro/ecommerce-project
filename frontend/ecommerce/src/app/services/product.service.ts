@@ -8,7 +8,7 @@ import { Observable, catchError, map, of } from 'rxjs';
 })
 export class ProductService {
   
-  private BASE_URL = 'http://192.168.0.23:8080/api/products'
+  private BASE_URL = 'http://localhost:8080/api/products'
 
   constructor(private http: HttpClient) { }
   
