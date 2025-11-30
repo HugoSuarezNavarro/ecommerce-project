@@ -12,6 +12,7 @@ export class DynamicCurrencyPipe implements PipeTransform {
 
   transform(value: number, currencyCode: string = 'EUR', digits?: string): string | null {
     const locale = this.localeService.getLocale();
+    currencyCode = (locale === 'en') ? 'GBP' : 'EUR'
     return this.currencyPipe.transform(value, currencyCode, 'symbol', digits, locale);
   }
 }
